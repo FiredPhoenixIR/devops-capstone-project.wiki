@@ -279,6 +279,19 @@ Steps to Complete
 
     Create an issue template in GitHub for your project's GitHub repository. Ensure the template includes the components listed below. You may want to copy, paste, then edit this text because it also contains the correct markdown syntax you will need for the template.
 
+    1
+    2
+    3
+    4
+    5
+    6
+    7
+    8
+    9
+    10
+    11
+    12
+
     **As a** [role]  
     **I need** [function]  
     **So that** [benefit]  

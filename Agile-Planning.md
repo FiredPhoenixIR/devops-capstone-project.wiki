@@ -278,7 +278,20 @@ In this exercise, you will create a user story template in GitHub that will help
 Steps to Complete
 
     Create an issue template in GitHub for your project's GitHub repository. Ensure the template includes the components listed below. You may want to copy, paste, then edit this text because it also contains the correct markdown syntax you will need for the template.
----
+
+    1
+    2
+    3
+    4
+    5
+    6
+    7
+    8
+    9
+    10
+    11
+    12
+
     **As a** [role]  
     **I need** [function]  
     **So that** [benefit]  
@@ -290,7 +303,7 @@ Steps to Complete
         Given [some context]
         When [certain action is taken]
         Then [the outcome of action is observed]
----
+
     Ensure that you have a new folder in your repository called .github/ISSUE_TEMPLATES. This folder will contain your new user story template.
 
 Evidence
